@@ -3,7 +3,6 @@ pluginManagement {
         mavenCentral()
         gradlePluginPortal()
     }
-    
 }
 
 dependencyResolutionManagement {
@@ -17,3 +16,4 @@ rootProject.name = "compiler-plugin-template"
 include("compiler-plugin")
 include("gradle-plugin")
 include("plugin-annotations")
+include("sample-app")

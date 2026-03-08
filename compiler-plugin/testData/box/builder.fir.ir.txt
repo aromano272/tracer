@@ -1,0 +1,686 @@
+FILE fqName:bla fileName:/builder.kt
+  PROPERTY name:builder visibility:public modality:FINAL [val]
+    FIELD PROPERTY_BACKING_FIELD name:builder type:bla.Builder visibility:private [final,static]
+      EXPRESSION_BODY
+        CONSTRUCTOR_CALL 'public constructor <init> () declared in bla.Builder' type=bla.Builder origin=null
+    FUN DEFAULT_PROPERTY_ACCESSOR name:<get-builder> visibility:public modality:FINAL returnType:bla.Builder
+      correspondingProperty: PROPERTY name:builder visibility:public modality:FINAL [val]
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun <get-builder> (): bla.Builder declared in bla'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:builder type:bla.Builder visibility:private [final,static]' type=bla.Builder origin=null
+  PROPERTY name:foo visibility:public modality:FINAL [val]
+    FIELD PROPERTY_BACKING_FIELD name:foo type:bla.FooEntity visibility:private [final,static]
+      EXPRESSION_BODY
+        CONSTRUCTOR_CALL 'public constructor <init> (id: kotlin.String, title: kotlin.String, age: kotlin.Int) declared in bla.FooEntity' type=bla.FooEntity origin=null
+          ARG id: CONST String type=kotlin.String value="foo-id"
+          ARG title: CONST String type=kotlin.String value="title"
+          ARG age: CONST Int type=kotlin.Int value=2
+    FUN DEFAULT_PROPERTY_ACCESSOR name:<get-foo> visibility:public modality:FINAL returnType:bla.FooEntity
+      correspondingProperty: PROPERTY name:foo visibility:public modality:FINAL [val]
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun <get-foo> (): bla.FooEntity declared in bla'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:foo type:bla.FooEntity visibility:private [final,static]' type=bla.FooEntity origin=null
+  PROPERTY name:bar visibility:public modality:FINAL [val]
+    FIELD PROPERTY_BACKING_FIELD name:bar type:bla.BarEntity visibility:private [final,static]
+      EXPRESSION_BODY
+        CONSTRUCTOR_CALL 'public constructor <init> (id: kotlin.String, name: kotlin.String) declared in bla.BarEntity' type=bla.BarEntity origin=null
+          ARG id: CONST String type=kotlin.String value="bar-id"
+          ARG name: CONST String type=kotlin.String value="name"
+    FUN DEFAULT_PROPERTY_ACCESSOR name:<get-bar> visibility:public modality:FINAL returnType:bla.BarEntity
+      correspondingProperty: PROPERTY name:bar visibility:public modality:FINAL [val]
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun <get-bar> (): bla.BarEntity declared in bla'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:bar type:bla.BarEntity visibility:private [final,static]' type=bla.BarEntity origin=null
+  PROPERTY name:dict visibility:public modality:FINAL [val]
+    FIELD PROPERTY_BACKING_FIELD name:dict type:bla.EntityDictionary visibility:private [final,static]
+      EXPRESSION_BODY
+        CONSTRUCTOR_CALL 'public constructor <init> (entities: kotlin.collections.MutableList<bla.Entity>) declared in bla.EntityDictionary' type=bla.EntityDictionary origin=null
+          ARG entities: CALL 'public final fun mutableListOf <T> (vararg elements: T of kotlin.collections.mutableListOf): kotlin.collections.MutableList<T of kotlin.collections.mutableListOf> declared in kotlin.collections' type=kotlin.collections.MutableList<bla.Entity> origin=null
+            TYPE_ARG T: bla.Entity
+            ARG elements: VARARG type=kotlin.Array<out bla.Entity> varargElementType=bla.Entity
+              CALL 'public final fun <get-foo> (): bla.FooEntity declared in bla' type=bla.FooEntity origin=GET_PROPERTY
+              CALL 'public final fun <get-bar> (): bla.BarEntity declared in bla' type=bla.BarEntity origin=GET_PROPERTY
+    FUN DEFAULT_PROPERTY_ACCESSOR name:<get-dict> visibility:public modality:FINAL returnType:bla.EntityDictionary
+      correspondingProperty: PROPERTY name:dict visibility:public modality:FINAL [val]
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun <get-dict> (): bla.EntityDictionary declared in bla'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:dict type:bla.EntityDictionary visibility:private [final,static]' type=bla.EntityDictionary origin=null
+  PROPERTY name:entityFoo visibility:public modality:FINAL [val]
+    FIELD PROPERTY_BACKING_FIELD name:entityFoo type:bla.Entity visibility:private [final,static]
+      EXPRESSION_BODY
+        CALL 'public final fun getEntity (index: kotlin.Int): bla.Entity declared in bla.EntityDictionary' type=bla.Entity origin=null
+          ARG <this>: CALL 'public final fun <get-dict> (): bla.EntityDictionary declared in bla' type=bla.EntityDictionary origin=GET_PROPERTY
+          ARG index: CONST Int type=kotlin.Int value=0
+    FUN DEFAULT_PROPERTY_ACCESSOR name:<get-entityFoo> visibility:public modality:FINAL returnType:bla.Entity
+      correspondingProperty: PROPERTY name:entityFoo visibility:public modality:FINAL [val]
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun <get-entityFoo> (): bla.Entity declared in bla'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:entityFoo type:bla.Entity visibility:private [final,static]' type=bla.Entity origin=null
+  CLASS CLASS name:BarEntity modality:FINAL visibility:public [data] superTypes:[bla.Entity]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:bla.BarEntity
+    PROPERTY name:id visibility:public modality:OPEN [val]
+      overridden:
+        public abstract id: kotlin.String declared in bla.Entity
+      FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'id: kotlin.String declared in bla.BarEntity.<init>' type=kotlin.String origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-id> visibility:public modality:OPEN returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.BarEntity
+        correspondingProperty: PROPERTY name:id visibility:public modality:OPEN [val]
+        overridden:
+          public abstract fun <get-id> (): kotlin.String declared in bla.Entity
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun <get-id> (): kotlin.String declared in bla.BarEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.<get-id>' type=bla.BarEntity origin=null
+    PROPERTY name:name visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:name type:kotlin.String visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'name: kotlin.String declared in bla.BarEntity.<init>' type=kotlin.String origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-name> visibility:public modality:FINAL returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.BarEntity
+        correspondingProperty: PROPERTY name:name visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-name> (): kotlin.String declared in bla.BarEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:name type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.<get-name>' type=bla.BarEntity origin=null
+    PROPERTY name:type visibility:public modality:OPEN [val]
+      overridden:
+        public abstract type: kotlin.String declared in bla.Entity
+      FIELD PROPERTY_BACKING_FIELD name:type type:kotlin.String visibility:private [final]
+        EXPRESSION_BODY
+          CONST String type=kotlin.String value="Bar"
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-type> visibility:public modality:OPEN returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.BarEntity
+        correspondingProperty: PROPERTY name:type visibility:public modality:OPEN [val]
+        overridden:
+          public abstract fun <get-type> (): kotlin.String declared in bla.Entity
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun <get-type> (): kotlin.String declared in bla.BarEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:type type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.<get-type>' type=bla.BarEntity origin=null
+    CONSTRUCTOR visibility:public returnType:bla.BarEntity [primary]
+      VALUE_PARAMETER kind:Regular name:id index:0 type:kotlin.String
+      VALUE_PARAMETER kind:Regular name:name index:1 type:kotlin.String
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:BarEntity modality:FINAL visibility:public [data] superTypes:[bla.Entity]' type=kotlin.Unit
+    FUN GENERATED_DATA_CLASS_MEMBER name:component1 visibility:public modality:FINAL returnType:kotlin.String [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.BarEntity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component1 (): kotlin.String declared in bla.BarEntity'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+            receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.component1' type=bla.BarEntity origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:component2 visibility:public modality:FINAL returnType:kotlin.String [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.BarEntity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component2 (): kotlin.String declared in bla.BarEntity'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:name type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+            receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.component2' type=bla.BarEntity origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:copy visibility:public modality:FINAL returnType:bla.BarEntity
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.BarEntity
+      VALUE_PARAMETER kind:Regular name:id index:1 type:kotlin.String
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+            receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.copy' type=bla.BarEntity origin=null
+      VALUE_PARAMETER kind:Regular name:name index:2 type:kotlin.String
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:name type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+            receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.copy' type=bla.BarEntity origin=null
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun copy (id: kotlin.String, name: kotlin.String): bla.BarEntity declared in bla.BarEntity'
+          CONSTRUCTOR_CALL 'public constructor <init> (id: kotlin.String, name: kotlin.String) declared in bla.BarEntity' type=bla.BarEntity origin=null
+            ARG id: GET_VAR 'id: kotlin.String declared in bla.BarEntity.copy' type=kotlin.String origin=null
+            ARG name: GET_VAR 'name: kotlin.String declared in bla.BarEntity.copy' type=kotlin.String origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.BarEntity
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.Entity
+      BLOCK_BODY
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun EQEQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQEQ
+              ARG arg0: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.equals' type=bla.BarEntity origin=null
+              ARG arg1: GET_VAR 'other: kotlin.Any? declared in bla.BarEntity.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.BarEntity'
+              CONST Boolean type=kotlin.Boolean value=true
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: TYPE_OP type=kotlin.Boolean origin=NOT_INSTANCEOF typeOperand=bla.BarEntity
+              GET_VAR 'other: kotlin.Any? declared in bla.BarEntity.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.BarEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        VAR IR_TEMPORARY_VARIABLE name:tmp_0 type:bla.BarEntity [val]
+          TYPE_OP type=bla.BarEntity origin=IMPLICIT_CAST typeOperand=bla.BarEntity
+            GET_VAR 'other: kotlin.Any? declared in bla.BarEntity.equals' type=kotlin.Any? origin=null
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                  receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.equals' type=bla.BarEntity origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                  receiver: GET_VAR 'val tmp_0: bla.BarEntity declared in bla.BarEntity.equals' type=bla.BarEntity origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.BarEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:name type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                  receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.equals' type=bla.BarEntity origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:name type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                  receiver: GET_VAR 'val tmp_0: bla.BarEntity declared in bla.BarEntity.equals' type=bla.BarEntity origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.BarEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.BarEntity'
+          CONST Boolean type=kotlin.Boolean value=true
+    FUN GENERATED_DATA_CLASS_MEMBER name:hashCode visibility:public modality:OPEN returnType:kotlin.Int
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.BarEntity
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in bla.Entity
+      BLOCK_BODY
+        VAR name:result type:kotlin.Int [var]
+          CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.String' type=kotlin.Int origin=null
+            ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.hashCode' type=bla.BarEntity origin=null
+        SET_VAR 'var result: kotlin.Int declared in bla.BarEntity.hashCode' type=kotlin.Unit origin=EQ
+          CALL 'public final fun plus (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+            ARG <this>: CALL 'public final fun times (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+              ARG <this>: GET_VAR 'var result: kotlin.Int declared in bla.BarEntity.hashCode' type=kotlin.Int origin=null
+              ARG other: CONST Int type=kotlin.Int value=31
+            ARG other: CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.String' type=kotlin.Int origin=null
+              ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:name type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.hashCode' type=bla.BarEntity origin=null
+        RETURN type=kotlin.Nothing from='public open fun hashCode (): kotlin.Int declared in bla.BarEntity'
+          GET_VAR 'var result: kotlin.Int declared in bla.BarEntity.hashCode' type=kotlin.Int origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:toString visibility:public modality:OPEN returnType:kotlin.String
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.BarEntity
+      overridden:
+        public open fun toString (): kotlin.String declared in bla.Entity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public open fun toString (): kotlin.String declared in bla.BarEntity'
+          STRING_CONCATENATION type=kotlin.String
+            CONST String type=kotlin.String value="BarEntity("
+            CONST String type=kotlin.String value="id="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.toString' type=bla.BarEntity origin=null
+            CONST String type=kotlin.String value=", "
+            CONST String type=kotlin.String value="name="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:name type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.BarEntity declared in bla.BarEntity.toString' type=bla.BarEntity origin=null
+            CONST String type=kotlin.String value=")"
+  CLASS CLASS name:Builder modality:FINAL visibility:public superTypes:[kotlin.Any]
+    annotations:
+      TraceableBuilder
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:bla.Builder
+    PROPERTY name:bTitle visibility:public modality:FINAL [var]
+      FIELD PROPERTY_BACKING_FIELD name:bTitle type:kotlin.String? visibility:private
+        EXPRESSION_BODY
+          CONST Null type=kotlin.Nothing? value=null
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-bTitle> visibility:public modality:FINAL returnType:kotlin.String?
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Builder
+        correspondingProperty: PROPERTY name:bTitle visibility:public modality:FINAL [var]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-bTitle> (): kotlin.String? declared in bla.Builder'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:bTitle type:kotlin.String? visibility:private' type=kotlin.String? origin=null
+              receiver: GET_VAR '<this>: bla.Builder declared in bla.Builder.<get-bTitle>' type=bla.Builder origin=null
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<set-bTitle> visibility:public modality:FINAL returnType:kotlin.Unit
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Builder
+        VALUE_PARAMETER kind:Regular name:<set-?> index:1 type:kotlin.String?
+        correspondingProperty: PROPERTY name:bTitle visibility:public modality:FINAL [var]
+        BLOCK_BODY
+          SET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:bTitle type:kotlin.String? visibility:private' type=kotlin.Unit origin=null
+            receiver: GET_VAR '<this>: bla.Builder declared in bla.Builder.<set-bTitle>' type=bla.Builder origin=null
+            value: GET_VAR '<set-?>: kotlin.String? declared in bla.Builder.<set-bTitle>' type=kotlin.String? origin=null
+    PROPERTY name:bAge visibility:public modality:FINAL [var]
+      FIELD PROPERTY_BACKING_FIELD name:bAge type:kotlin.Int? visibility:private
+        EXPRESSION_BODY
+          CONST Null type=kotlin.Nothing? value=null
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-bAge> visibility:public modality:FINAL returnType:kotlin.Int?
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Builder
+        correspondingProperty: PROPERTY name:bAge visibility:public modality:FINAL [var]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-bAge> (): kotlin.Int? declared in bla.Builder'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:bAge type:kotlin.Int? visibility:private' type=kotlin.Int? origin=null
+              receiver: GET_VAR '<this>: bla.Builder declared in bla.Builder.<get-bAge>' type=bla.Builder origin=null
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<set-bAge> visibility:public modality:FINAL returnType:kotlin.Unit
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Builder
+        VALUE_PARAMETER kind:Regular name:<set-?> index:1 type:kotlin.Int?
+        correspondingProperty: PROPERTY name:bAge visibility:public modality:FINAL [var]
+        BLOCK_BODY
+          SET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:bAge type:kotlin.Int? visibility:private' type=kotlin.Unit origin=null
+            receiver: GET_VAR '<this>: bla.Builder declared in bla.Builder.<set-bAge>' type=bla.Builder origin=null
+            value: GET_VAR '<set-?>: kotlin.Int? declared in bla.Builder.<set-bAge>' type=kotlin.Int? origin=null
+    PROPERTY name:bName visibility:public modality:FINAL [var]
+      FIELD PROPERTY_BACKING_FIELD name:bName type:kotlin.String? visibility:private
+        EXPRESSION_BODY
+          CONST Null type=kotlin.Nothing? value=null
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-bName> visibility:public modality:FINAL returnType:kotlin.String?
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Builder
+        correspondingProperty: PROPERTY name:bName visibility:public modality:FINAL [var]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-bName> (): kotlin.String? declared in bla.Builder'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:bName type:kotlin.String? visibility:private' type=kotlin.String? origin=null
+              receiver: GET_VAR '<this>: bla.Builder declared in bla.Builder.<get-bName>' type=bla.Builder origin=null
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<set-bName> visibility:public modality:FINAL returnType:kotlin.Unit
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Builder
+        VALUE_PARAMETER kind:Regular name:<set-?> index:1 type:kotlin.String?
+        correspondingProperty: PROPERTY name:bName visibility:public modality:FINAL [var]
+        BLOCK_BODY
+          SET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:bName type:kotlin.String? visibility:private' type=kotlin.Unit origin=null
+            receiver: GET_VAR '<this>: bla.Builder declared in bla.Builder.<set-bName>' type=bla.Builder origin=null
+            value: GET_VAR '<set-?>: kotlin.String? declared in bla.Builder.<set-bName>' type=kotlin.String? origin=null
+    PROPERTY name:tracers visibility:public modality:FINAL [val]
+      annotations:
+        Tracers
+      FIELD PROPERTY_BACKING_FIELD name:tracers type:kotlin.collections.MutableMap<kotlin.String, com.andreromano.tracer.Tracer> visibility:private [final]
+        EXPRESSION_BODY
+          CALL 'public final fun mutableMapOf <K, V> (): kotlin.collections.MutableMap<K of kotlin.collections.mutableMapOf, V of kotlin.collections.mutableMapOf> declared in kotlin.collections' type=kotlin.collections.MutableMap<kotlin.String, com.andreromano.tracer.Tracer> origin=null
+            TYPE_ARG K: kotlin.String
+            TYPE_ARG V: com.andreromano.tracer.Tracer
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-tracers> visibility:public modality:FINAL returnType:kotlin.collections.MutableMap<kotlin.String, com.andreromano.tracer.Tracer>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Builder
+        correspondingProperty: PROPERTY name:tracers visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-tracers> (): kotlin.collections.MutableMap<kotlin.String, com.andreromano.tracer.Tracer> declared in bla.Builder'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:tracers type:kotlin.collections.MutableMap<kotlin.String, com.andreromano.tracer.Tracer> visibility:private [final]' type=kotlin.collections.MutableMap<kotlin.String, com.andreromano.tracer.Tracer> origin=null
+              receiver: GET_VAR '<this>: bla.Builder declared in bla.Builder.<get-tracers>' type=bla.Builder origin=null
+    CONSTRUCTOR visibility:public returnType:bla.Builder [primary]
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:Builder modality:FINAL visibility:public superTypes:[kotlin.Any]' type=kotlin.Unit
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+  CLASS CLASS name:EntityDictionary modality:FINAL visibility:public [data] superTypes:[kotlin.Any]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:bla.EntityDictionary
+    PROPERTY name:entities visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:entities type:kotlin.collections.MutableList<bla.Entity> visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'entities: kotlin.collections.MutableList<bla.Entity> declared in bla.EntityDictionary.<init>' type=kotlin.collections.MutableList<bla.Entity> origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-entities> visibility:public modality:FINAL returnType:kotlin.collections.MutableList<bla.Entity>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.EntityDictionary
+        correspondingProperty: PROPERTY name:entities visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-entities> (): kotlin.collections.MutableList<bla.Entity> declared in bla.EntityDictionary'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:entities type:kotlin.collections.MutableList<bla.Entity> visibility:private [final]' type=kotlin.collections.MutableList<bla.Entity> origin=null
+              receiver: GET_VAR '<this>: bla.EntityDictionary declared in bla.EntityDictionary.<get-entities>' type=bla.EntityDictionary origin=null
+    CONSTRUCTOR visibility:public returnType:bla.EntityDictionary [primary]
+      VALUE_PARAMETER kind:Regular name:entities index:0 type:kotlin.collections.MutableList<bla.Entity>
+        EXPRESSION_BODY
+          CALL 'public final fun mutableListOf <T> (): kotlin.collections.MutableList<T of kotlin.collections.mutableListOf> declared in kotlin.collections' type=kotlin.collections.MutableList<bla.Entity> origin=null
+            TYPE_ARG T: bla.Entity
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:EntityDictionary modality:FINAL visibility:public [data] superTypes:[kotlin.Any]' type=kotlin.Unit
+    FUN GENERATED_DATA_CLASS_MEMBER name:component1 visibility:public modality:FINAL returnType:kotlin.collections.MutableList<bla.Entity> [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.EntityDictionary
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component1 (): kotlin.collections.MutableList<bla.Entity> declared in bla.EntityDictionary'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:entities type:kotlin.collections.MutableList<bla.Entity> visibility:private [final]' type=kotlin.collections.MutableList<bla.Entity> origin=null
+            receiver: GET_VAR '<this>: bla.EntityDictionary declared in bla.EntityDictionary.component1' type=bla.EntityDictionary origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:copy visibility:public modality:FINAL returnType:bla.EntityDictionary
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.EntityDictionary
+      VALUE_PARAMETER kind:Regular name:entities index:1 type:kotlin.collections.MutableList<bla.Entity>
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:entities type:kotlin.collections.MutableList<bla.Entity> visibility:private [final]' type=kotlin.collections.MutableList<bla.Entity> origin=null
+            receiver: GET_VAR '<this>: bla.EntityDictionary declared in bla.EntityDictionary.copy' type=bla.EntityDictionary origin=null
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun copy (entities: kotlin.collections.MutableList<bla.Entity>): bla.EntityDictionary declared in bla.EntityDictionary'
+          CONSTRUCTOR_CALL 'public constructor <init> (entities: kotlin.collections.MutableList<bla.Entity>) declared in bla.EntityDictionary' type=bla.EntityDictionary origin=null
+            ARG entities: GET_VAR 'entities: kotlin.collections.MutableList<bla.Entity> declared in bla.EntityDictionary.copy' type=kotlin.collections.MutableList<bla.Entity> origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.EntityDictionary
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+      BLOCK_BODY
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun EQEQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQEQ
+              ARG arg0: GET_VAR '<this>: bla.EntityDictionary declared in bla.EntityDictionary.equals' type=bla.EntityDictionary origin=null
+              ARG arg1: GET_VAR 'other: kotlin.Any? declared in bla.EntityDictionary.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.EntityDictionary'
+              CONST Boolean type=kotlin.Boolean value=true
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: TYPE_OP type=kotlin.Boolean origin=NOT_INSTANCEOF typeOperand=bla.EntityDictionary
+              GET_VAR 'other: kotlin.Any? declared in bla.EntityDictionary.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.EntityDictionary'
+              CONST Boolean type=kotlin.Boolean value=false
+        VAR IR_TEMPORARY_VARIABLE name:tmp_1 type:bla.EntityDictionary [val]
+          TYPE_OP type=bla.EntityDictionary origin=IMPLICIT_CAST typeOperand=bla.EntityDictionary
+            GET_VAR 'other: kotlin.Any? declared in bla.EntityDictionary.equals' type=kotlin.Any? origin=null
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:entities type:kotlin.collections.MutableList<bla.Entity> visibility:private [final]' type=kotlin.collections.MutableList<bla.Entity> origin=null
+                  receiver: GET_VAR '<this>: bla.EntityDictionary declared in bla.EntityDictionary.equals' type=bla.EntityDictionary origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:entities type:kotlin.collections.MutableList<bla.Entity> visibility:private [final]' type=kotlin.collections.MutableList<bla.Entity> origin=null
+                  receiver: GET_VAR 'val tmp_1: bla.EntityDictionary declared in bla.EntityDictionary.equals' type=bla.EntityDictionary origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.EntityDictionary'
+              CONST Boolean type=kotlin.Boolean value=false
+        RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.EntityDictionary'
+          CONST Boolean type=kotlin.Boolean value=true
+    FUN GENERATED_DATA_CLASS_MEMBER name:hashCode visibility:public modality:OPEN returnType:kotlin.Int
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.EntityDictionary
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public open fun hashCode (): kotlin.Int declared in bla.EntityDictionary'
+          CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.collections.MutableList' type=kotlin.Int origin=null
+            ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:entities type:kotlin.collections.MutableList<bla.Entity> visibility:private [final]' type=kotlin.collections.MutableList<bla.Entity> origin=null
+              receiver: GET_VAR '<this>: bla.EntityDictionary declared in bla.EntityDictionary.hashCode' type=bla.EntityDictionary origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:toString visibility:public modality:OPEN returnType:kotlin.String
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.EntityDictionary
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public open fun toString (): kotlin.String declared in bla.EntityDictionary'
+          STRING_CONCATENATION type=kotlin.String
+            CONST String type=kotlin.String value="EntityDictionary("
+            CONST String type=kotlin.String value="entities="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:entities type:kotlin.collections.MutableList<bla.Entity> visibility:private [final]' type=kotlin.collections.MutableList<bla.Entity> origin=null
+              receiver: GET_VAR '<this>: bla.EntityDictionary declared in bla.EntityDictionary.toString' type=bla.EntityDictionary origin=null
+            CONST String type=kotlin.String value=")"
+    FUN name:getEntity visibility:public modality:FINAL returnType:bla.Entity
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.EntityDictionary
+      VALUE_PARAMETER kind:Regular name:index index:1 type:kotlin.Int
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun getEntity (index: kotlin.Int): bla.Entity declared in bla.EntityDictionary'
+          CALL 'public final fun CHECK_NOT_NULL <T0> (arg0: T0 of kotlin.internal.ir.CHECK_NOT_NULL?): {T0 of kotlin.internal.ir.CHECK_NOT_NULL & Any} declared in kotlin.internal.ir' type=bla.Entity origin=EXCLEXCL
+            TYPE_ARG T0: bla.Entity
+            ARG arg0: CALL 'public abstract fun get (index: kotlin.Int): E of kotlin.collections.MutableList declared in kotlin.collections.MutableList' type=bla.Entity origin=GET_ARRAY_ELEMENT
+              ARG <this>: CALL 'public final fun <get-entities> (): kotlin.collections.MutableList<bla.Entity> declared in bla.EntityDictionary' type=kotlin.collections.MutableList<bla.Entity> origin=GET_PROPERTY
+                ARG <this>: GET_VAR '<this>: bla.EntityDictionary declared in bla.EntityDictionary.getEntity' type=bla.EntityDictionary origin=IMPLICIT_ARGUMENT
+              ARG index: GET_VAR 'index: kotlin.Int declared in bla.EntityDictionary.getEntity' type=kotlin.Int origin=null
+  CLASS CLASS name:FooEntity modality:FINAL visibility:public [data] superTypes:[bla.Entity]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:bla.FooEntity
+    PROPERTY name:id visibility:public modality:OPEN [val]
+      overridden:
+        public abstract id: kotlin.String declared in bla.Entity
+      FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'id: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-id> visibility:public modality:OPEN returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+        correspondingProperty: PROPERTY name:id visibility:public modality:OPEN [val]
+        overridden:
+          public abstract fun <get-id> (): kotlin.String declared in bla.Entity
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun <get-id> (): kotlin.String declared in bla.FooEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.<get-id>' type=bla.FooEntity origin=null
+    PROPERTY name:title visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:title type:kotlin.String visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'title: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-title> visibility:public modality:FINAL returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+        correspondingProperty: PROPERTY name:title visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-title> (): kotlin.String declared in bla.FooEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.<get-title>' type=bla.FooEntity origin=null
+    PROPERTY name:age visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:age type:kotlin.Int visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'age: kotlin.Int declared in bla.FooEntity.<init>' type=kotlin.Int origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-age> visibility:public modality:FINAL returnType:kotlin.Int
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+        correspondingProperty: PROPERTY name:age visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-age> (): kotlin.Int declared in bla.FooEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:kotlin.Int visibility:private [final]' type=kotlin.Int origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.<get-age>' type=bla.FooEntity origin=null
+    PROPERTY name:type visibility:public modality:OPEN [val]
+      overridden:
+        public abstract type: kotlin.String declared in bla.Entity
+      FIELD PROPERTY_BACKING_FIELD name:type type:kotlin.String visibility:private [final]
+        EXPRESSION_BODY
+          CONST String type=kotlin.String value="Foo"
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-type> visibility:public modality:OPEN returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+        correspondingProperty: PROPERTY name:type visibility:public modality:OPEN [val]
+        overridden:
+          public abstract fun <get-type> (): kotlin.String declared in bla.Entity
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun <get-type> (): kotlin.String declared in bla.FooEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:type type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.<get-type>' type=bla.FooEntity origin=null
+    CONSTRUCTOR visibility:public returnType:bla.FooEntity [primary]
+      VALUE_PARAMETER kind:Regular name:id index:0 type:kotlin.String
+      VALUE_PARAMETER kind:Regular name:title index:1 type:kotlin.String
+      VALUE_PARAMETER kind:Regular name:age index:2 type:kotlin.Int
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:FooEntity modality:FINAL visibility:public [data] superTypes:[bla.Entity]' type=kotlin.Unit
+    FUN GENERATED_DATA_CLASS_MEMBER name:component1 visibility:public modality:FINAL returnType:kotlin.String [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component1 (): kotlin.String declared in bla.FooEntity'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.component1' type=bla.FooEntity origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:component2 visibility:public modality:FINAL returnType:kotlin.String [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component2 (): kotlin.String declared in bla.FooEntity'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.component2' type=bla.FooEntity origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:component3 visibility:public modality:FINAL returnType:kotlin.Int [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component3 (): kotlin.Int declared in bla.FooEntity'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:kotlin.Int visibility:private [final]' type=kotlin.Int origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.component3' type=bla.FooEntity origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:copy visibility:public modality:FINAL returnType:bla.FooEntity
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      VALUE_PARAMETER kind:Regular name:id index:1 type:kotlin.String
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.copy' type=bla.FooEntity origin=null
+      VALUE_PARAMETER kind:Regular name:title index:2 type:kotlin.String
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.copy' type=bla.FooEntity origin=null
+      VALUE_PARAMETER kind:Regular name:age index:3 type:kotlin.Int
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:kotlin.Int visibility:private [final]' type=kotlin.Int origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.copy' type=bla.FooEntity origin=null
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun copy (id: kotlin.String, title: kotlin.String, age: kotlin.Int): bla.FooEntity declared in bla.FooEntity'
+          CONSTRUCTOR_CALL 'public constructor <init> (id: kotlin.String, title: kotlin.String, age: kotlin.Int) declared in bla.FooEntity' type=bla.FooEntity origin=null
+            ARG id: GET_VAR 'id: kotlin.String declared in bla.FooEntity.copy' type=kotlin.String origin=null
+            ARG title: GET_VAR 'title: kotlin.String declared in bla.FooEntity.copy' type=kotlin.String origin=null
+            ARG age: GET_VAR 'age: kotlin.Int declared in bla.FooEntity.copy' type=kotlin.Int origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.Entity
+      BLOCK_BODY
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun EQEQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQEQ
+              ARG arg0: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+              ARG arg1: GET_VAR 'other: kotlin.Any? declared in bla.FooEntity.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=true
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: TYPE_OP type=kotlin.Boolean origin=NOT_INSTANCEOF typeOperand=bla.FooEntity
+              GET_VAR 'other: kotlin.Any? declared in bla.FooEntity.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        VAR IR_TEMPORARY_VARIABLE name:tmp_2 type:bla.FooEntity [val]
+          TYPE_OP type=bla.FooEntity origin=IMPLICIT_CAST typeOperand=bla.FooEntity
+            GET_VAR 'other: kotlin.Any? declared in bla.FooEntity.equals' type=kotlin.Any? origin=null
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                  receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                  receiver: GET_VAR 'val tmp_2: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                  receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                  receiver: GET_VAR 'val tmp_2: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:kotlin.Int visibility:private [final]' type=kotlin.Int origin=null
+                  receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:kotlin.Int visibility:private [final]' type=kotlin.Int origin=null
+                  receiver: GET_VAR 'val tmp_2: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+          CONST Boolean type=kotlin.Boolean value=true
+    FUN GENERATED_DATA_CLASS_MEMBER name:hashCode visibility:public modality:OPEN returnType:kotlin.Int
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in bla.Entity
+      BLOCK_BODY
+        VAR name:result type:kotlin.Int [var]
+          CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.String' type=kotlin.Int origin=null
+            ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.hashCode' type=bla.FooEntity origin=null
+        SET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Unit origin=EQ
+          CALL 'public final fun plus (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+            ARG <this>: CALL 'public final fun times (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+              ARG <this>: GET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Int origin=null
+              ARG other: CONST Int type=kotlin.Int value=31
+            ARG other: CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.String' type=kotlin.Int origin=null
+              ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.hashCode' type=bla.FooEntity origin=null
+        SET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Unit origin=EQ
+          CALL 'public final fun plus (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+            ARG <this>: CALL 'public final fun times (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+              ARG <this>: GET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Int origin=null
+              ARG other: CONST Int type=kotlin.Int value=31
+            ARG other: CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+              ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:kotlin.Int visibility:private [final]' type=kotlin.Int origin=null
+                receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.hashCode' type=bla.FooEntity origin=null
+        RETURN type=kotlin.Nothing from='public open fun hashCode (): kotlin.Int declared in bla.FooEntity'
+          GET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Int origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:toString visibility:public modality:OPEN returnType:kotlin.String
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      overridden:
+        public open fun toString (): kotlin.String declared in bla.Entity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public open fun toString (): kotlin.String declared in bla.FooEntity'
+          STRING_CONCATENATION type=kotlin.String
+            CONST String type=kotlin.String value="FooEntity("
+            CONST String type=kotlin.String value="id="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.toString' type=bla.FooEntity origin=null
+            CONST String type=kotlin.String value=", "
+            CONST String type=kotlin.String value="title="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.toString' type=bla.FooEntity origin=null
+            CONST String type=kotlin.String value=", "
+            CONST String type=kotlin.String value="age="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:kotlin.Int visibility:private [final]' type=kotlin.Int origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.toString' type=bla.FooEntity origin=null
+            CONST String type=kotlin.String value=")"
+  CLASS INTERFACE name:Entity modality:ABSTRACT visibility:public superTypes:[kotlin.Any]
+    annotations:
+      TraceableEntity
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:bla.Entity
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+    PROPERTY name:id visibility:public modality:ABSTRACT [val]
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-id> visibility:public modality:ABSTRACT returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Entity
+        correspondingProperty: PROPERTY name:id visibility:public modality:ABSTRACT [val]
+    PROPERTY name:type visibility:public modality:ABSTRACT [val]
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-type> visibility:public modality:ABSTRACT returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Entity
+        correspondingProperty: PROPERTY name:type visibility:public modality:ABSTRACT [val]
+  FUN name:box visibility:public modality:FINAL returnType:kotlin.String
+    BLOCK_BODY
+      RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in bla'
+        BLOCK type=kotlin.String origin=ELVIS
+          VAR IR_TEMPORARY_VARIABLE name:tmp_3 type:kotlin.String? [val]
+            CALL 'public final fun takeIf <T> (<this>: T of kotlin.takeIf, predicate: kotlin.Function1<T of kotlin.takeIf, kotlin.Boolean>): T of kotlin.takeIf? declared in kotlin' type=kotlin.String? origin=null
+              TYPE_ARG T: kotlin.String
+              ARG <this>: CONST String type=kotlin.String value="OK"
+              ARG predicate: FUN_EXPR type=kotlin.Function1<kotlin.String, kotlin.Boolean> origin=LAMBDA
+                FUN LOCAL_FUNCTION_FOR_LAMBDA name:<anonymous> visibility:local modality:FINAL returnType:kotlin.Boolean
+                  VALUE_PARAMETER kind:Regular name:it index:0 type:kotlin.String
+                  BLOCK_BODY
+                    RETURN type=kotlin.Nothing from='local final fun <anonymous> (it: kotlin.String): kotlin.Boolean declared in bla.box'
+                      CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQ
+                        ARG arg0: CALL 'public abstract fun <get-size> (): kotlin.Int declared in kotlin.collections.MutableMap' type=kotlin.Int origin=GET_PROPERTY
+                          ARG <this>: CALL 'public final fun <get-tracers> (): kotlin.collections.MutableMap<kotlin.String, com.andreromano.tracer.Tracer> declared in bla.Builder' type=kotlin.collections.MutableMap<kotlin.String, com.andreromano.tracer.Tracer> origin=GET_PROPERTY
+                            ARG <this>: CALL 'public final fun <get-builder> (): bla.Builder declared in bla' type=bla.Builder origin=GET_PROPERTY
+                        ARG arg1: CONST Int type=kotlin.Int value=3
+          WHEN type=kotlin.String origin=null
+            BRANCH
+              if: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQ
+                ARG arg0: GET_VAR 'val tmp_3: kotlin.String? declared in bla.box' type=kotlin.String? origin=null
+                ARG arg1: CONST Null type=kotlin.Nothing? value=null
+              then: CONST String type=kotlin.String value=""
+            BRANCH
+              if: CONST Boolean type=kotlin.Boolean value=true
+              then: GET_VAR 'val tmp_3: kotlin.String? declared in bla.box' type=kotlin.String? origin=null
+FILE fqName:foo.bar fileName:foo/bar/MyClass.kt
+  CLASS GENERATED[com.andreromano.tracer.fir.SimpleClassGenerator.Key] CLASS name:MyClass modality:FINAL visibility:public superTypes:[kotlin.Any]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:foo.bar.MyClass
+    CONSTRUCTOR GENERATED[com.andreromano.tracer.fir.SimpleClassGenerator.Key] visibility:public returnType:foo.bar.MyClass
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS GENERATED[com.andreromano.tracer.fir.SimpleClassGenerator.Key] CLASS name:MyClass modality:FINAL visibility:public superTypes:[kotlin.Any]' type=foo.bar.MyClass
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+    FUN GENERATED[com.andreromano.tracer.fir.SimpleClassGenerator.Key] name:foo visibility:public modality:FINAL returnType:kotlin.String
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:foo.bar.MyClass
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun foo (): kotlin.String declared in foo.bar.MyClass'
+          CONST String type=kotlin.String value="Hello world"

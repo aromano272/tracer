@@ -1,3 +1,15 @@
-public abstract interface annotation class org/jetbrains/kotlin/compiler/plugin/template/SomeAnnotation : java/lang/annotation/Annotation {
+public abstract interface annotation class com/andreromano/tracer/SomeAnnotation : java/lang/annotation/Annotation {
+}
+
+public abstract interface annotation class com/andreromano/tracer/TraceableBuilder : java/lang/annotation/Annotation {
+}
+
+public abstract interface annotation class com/andreromano/tracer/TraceableEntity : java/lang/annotation/Annotation {
+}
+
+public abstract interface annotation class com/andreromano/tracer/Tracers : java/lang/annotation/Annotation {
+}
+
+public data class com/andreromano/tracer/Tracer {
 }
 

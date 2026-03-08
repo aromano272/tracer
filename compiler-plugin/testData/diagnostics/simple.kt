@@ -2,7 +2,7 @@
 
 package foo.bar
 
-import org.jetbrains.kotlin.compiler.plugin.template.SomeAnnotation
+import com.andreromano.tracer.SomeAnnotation
 
 @SomeAnnotation
 fun test() {

@@ -11,7 +11,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "compiler-plugin-template"
+rootProject.name = "tracer"
 
 include("compiler-plugin")
 include("gradle-plugin")

@@ -1,0 +1,55 @@
+public abstract interface bla/Entity : java/lang/Object {
+    public abstract com.andreromano.tracer.Tracer getId()
+
+    public abstract com.andreromano.tracer.Tracer getType()
+}
+
+public final class bla/EntityKt : java/lang/Object {
+    public final static java.lang.String box()
+}
+
+public final class bla/FooEntity : java/lang/Object, bla/Entity {
+    private final com.andreromano.tracer.Tracer age
+
+    private final com.andreromano.tracer.Tracer id
+
+    private final com.andreromano.tracer.Tracer title
+
+    private final com.andreromano.tracer.Tracer type
+
+    public void <init>(com.andreromano.tracer.Tracer id, com.andreromano.tracer.Tracer type, com.andreromano.tracer.Tracer title, com.andreromano.tracer.Tracer age)
+
+    public void <init>(java.lang.String id, java.lang.String type, java.lang.String title, int age)
+
+    public final com.andreromano.tracer.Tracer component1()
+
+    public final com.andreromano.tracer.Tracer component2()
+
+    public final com.andreromano.tracer.Tracer component3()
+
+    public final com.andreromano.tracer.Tracer component4()
+
+    public final bla.FooEntity copy(com.andreromano.tracer.Tracer id, com.andreromano.tracer.Tracer type, com.andreromano.tracer.Tracer title, com.andreromano.tracer.Tracer age)
+
+    public static bla.FooEntity copy$default(bla.FooEntity p0, com.andreromano.tracer.Tracer p1, com.andreromano.tracer.Tracer p2, com.andreromano.tracer.Tracer p3, com.andreromano.tracer.Tracer p4, int p5, java.lang.Object p6)
+
+    public boolean equals(java.lang.Object other)
+
+    public final com.andreromano.tracer.Tracer getAge()
+
+    public com.andreromano.tracer.Tracer getId()
+
+    public final com.andreromano.tracer.Tracer getTitle()
+
+    public com.andreromano.tracer.Tracer getType()
+
+    public int hashCode()
+
+    public java.lang.String toString()
+}
+
+public final class foo/bar/MyClass : java/lang/Object {
+    public void <init>()
+
+    public final java.lang.String foo()
+}

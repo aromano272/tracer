@@ -2,6 +2,7 @@ package com.andreromano.tracer
 
 import com.andreromano.tracer.runners.AbstractJvmBoxTest
 import com.andreromano.tracer.runners.AbstractJvmDiagnosticTest
+import com.andreromano.tracer.runners.AbstractSerializationFirLightTreeAsmLikeInstructionsListingTest
 import org.jetbrains.kotlin.generators.dsl.junit5.generateTestGroupSuiteWithJUnit5
 
 fun main() {
@@ -14,6 +15,11 @@ fun main() {
             testClass<AbstractJvmBoxTest> {
                 model("box")
             }
+
+            testClass<AbstractSerializationFirLightTreeAsmLikeInstructionsListingTest> {
+                model("box")
+            }
+
         }
     }
 }

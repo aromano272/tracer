@@ -1,0 +1,55 @@
+FILE: entity.kt
+    package bla
+
+    @R|com/andreromano/tracer/TraceableEntity|() public abstract interface Entity : R|kotlin/Any| {
+        public abstract val id: R|com/andreromano/tracer/Tracer<kotlin/String>|
+            public get(): R|com/andreromano/tracer/Tracer<kotlin/String>|
+
+        public abstract val type: R|com/andreromano/tracer/Tracer<kotlin/String>|
+            public get(): R|com/andreromano/tracer/Tracer<kotlin/String>|
+
+    }
+    public final data class FooEntity : R|bla/Entity| {
+        public constructor(id: R|com/andreromano/tracer/Tracer<kotlin/String>|, type: R|com/andreromano/tracer/Tracer<kotlin/String>|, title: R|com/andreromano/tracer/Tracer<kotlin/String>|, age: R|com/andreromano/tracer/Tracer<kotlin/Int>|): R|bla/FooEntity| {
+            super<R|kotlin/Any|>()
+        }
+
+        public open override val id: R|com/andreromano/tracer/Tracer<kotlin/String>| = R|<local>/id|
+            public get(): R|com/andreromano/tracer/Tracer<kotlin/String>|
+
+        public open override val type: R|com/andreromano/tracer/Tracer<kotlin/String>| = R|<local>/type|
+            public get(): R|com/andreromano/tracer/Tracer<kotlin/String>|
+
+        public final val title: R|com/andreromano/tracer/Tracer<kotlin/String>| = R|<local>/title|
+            public get(): R|com/andreromano/tracer/Tracer<kotlin/String>|
+
+        public final val age: R|com/andreromano/tracer/Tracer<kotlin/Int>| = R|<local>/age|
+            public get(): R|com/andreromano/tracer/Tracer<kotlin/Int>|
+
+        public constructor(id: R|kotlin/String|, type: R|kotlin/String|, title: R|kotlin/String|, age: R|kotlin/Int|): R|bla/FooEntity| {
+            this<R|bla/FooEntity|>(R|com/andreromano/tracer/Tracer.Tracer|<R|kotlin/String|>(R|<local>/id|, R|<local>/type|, String(id), R|<local>/id|), R|com/andreromano/tracer/Tracer.Tracer|<R|kotlin/String|>(R|<local>/id|, R|<local>/type|, String(type), R|<local>/type|), R|com/andreromano/tracer/Tracer.Tracer|<R|kotlin/String|>(R|<local>/id|, R|<local>/type|, String(title), R|<local>/title|), R|com/andreromano/tracer/Tracer.Tracer|<R|kotlin/Int|>(R|<local>/id|, R|<local>/type|, String(age), R|<local>/age|))
+        }
+
+        public final operator fun component1(): R|com/andreromano/tracer/Tracer<kotlin/String>|
+
+        public final operator fun component2(): R|com/andreromano/tracer/Tracer<kotlin/String>|
+
+        public final operator fun component3(): R|com/andreromano/tracer/Tracer<kotlin/String>|
+
+        public final operator fun component4(): R|com/andreromano/tracer/Tracer<kotlin/Int>|
+
+        public final fun copy(id: R|com/andreromano/tracer/Tracer<kotlin/String>| = this@R|bla/FooEntity|.R|bla/FooEntity.id|, type: R|com/andreromano/tracer/Tracer<kotlin/String>| = this@R|bla/FooEntity|.R|bla/FooEntity.type|, title: R|com/andreromano/tracer/Tracer<kotlin/String>| = this@R|bla/FooEntity|.R|bla/FooEntity.title|, age: R|com/andreromano/tracer/Tracer<kotlin/Int>| = this@R|bla/FooEntity|.R|bla/FooEntity.age|): R|bla/FooEntity|
+
+    }
+    public final fun box(): R|kotlin/String| {
+        ^box String(OK)
+    }
+FILE: foo/bar/MyClass.kt
+    package foo.bar
+
+    public final class MyClass : R|kotlin/Any| {
+        public final fun foo(): R|kotlin/String|
+
+        public constructor(): R|foo/bar/MyClass|
+
+    }

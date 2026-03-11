@@ -42,17 +42,18 @@ data class EntityDictionary(
     fun getEntity(index: Int): Entity = entities[index]!!
 }
 
-val builder = Builder()
-val foo = FooEntity("foo-id", "title", 2)
-val bar = BarEntity("bar-id", "name")
-val dict = EntityDictionary(mutableListOf(foo, bar))
+fun box(): String {
+    val builder = Builder()
+    val foo = FooEntity("foo-id", "title", 2)
+    val bar = BarEntity("bar-id", "name")
+    val dict = EntityDictionary(mutableListOf(foo, bar))
 
-val entityFoo = dict.getEntity(0)
-builder.bTitle = entityFoo.title
-builder.bAge = entityFoo.age
-builder.bName = dict.getEntity(1).name
+    val entityFoo = dict.getEntity(0) as FooEntity
+    builder.bTitle = entityFoo.title
+    builder.bAge = entityFoo.age
+    builder.bName = (dict.getEntity(1) as BarEntity).name
 
-
-fun box(): String = "OK".takeIf {
-    builder.tracers.size == 3
-} ?: ""
+    return "OK".takeIf {
+        builder.tracers.size == 3
+    } ?: "NOK"
+}

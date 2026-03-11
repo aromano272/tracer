@@ -1,0 +1,135 @@
+public final class bla/BarEntity : java/lang/Object, bla/Entity {
+    private final java.lang.String id
+
+    private final java.lang.String name
+
+    private final java.lang.String type
+
+    public void <init>(java.lang.String id, java.lang.String name)
+
+    public final java.lang.String component1()
+
+    public final java.lang.String component2()
+
+    public final bla.BarEntity copy(java.lang.String id, java.lang.String name)
+
+    public static bla.BarEntity copy$default(bla.BarEntity p0, java.lang.String p1, java.lang.String p2, int p3, java.lang.Object p4)
+
+    public boolean equals(java.lang.Object other)
+
+    public java.lang.String getId()
+
+    public final java.lang.String getName()
+
+    public java.lang.String getType()
+
+    public int hashCode()
+
+    public java.lang.String toString()
+}
+
+public final class bla/Builder : java/lang/Object {
+    private java.lang.Integer bAge
+
+    private java.lang.String bName
+
+    private java.lang.String bTitle
+
+    private final java.util.Map tracers
+
+    public void <init>()
+
+    public final java.lang.Integer getBAge()
+
+    public final java.lang.String getBName()
+
+    public final java.lang.String getBTitle()
+
+    public final java.util.Map getTracers()
+
+    public static void getTracers$annotations()
+
+    public final void setBAge(java.lang.Integer <set-?>)
+
+    public final void setBName(java.lang.String <set-?>)
+
+    public final void setBTitle(java.lang.String <set-?>)
+}
+
+public final class bla/BuilderKt : java/lang/Object {
+    public final static java.lang.String box()
+}
+
+public abstract interface bla/Entity : java/lang/Object {
+    public abstract java.lang.String getId()
+
+    public abstract java.lang.String getType()
+}
+
+public final class bla/EntityDictionary : java/lang/Object {
+    private final java.util.List entities
+
+    public void <init>(java.util.List entities)
+
+    public void <init>(java.util.List p0, int p1, kotlin.jvm.internal.DefaultConstructorMarker p2)
+
+    public void <init>()
+
+    public final java.util.List component1()
+
+    public final bla.EntityDictionary copy(java.util.List entities)
+
+    public static bla.EntityDictionary copy$default(bla.EntityDictionary p0, java.util.List p1, int p2, java.lang.Object p3)
+
+    public boolean equals(java.lang.Object other)
+
+    public final java.util.List getEntities()
+
+    public final bla.Entity getEntity(int index)
+
+    public int hashCode()
+
+    public java.lang.String toString()
+}
+
+public final class bla/FooEntity : java/lang/Object, bla/Entity {
+    private final int age
+
+    private final java.lang.String id
+
+    private final java.lang.String title
+
+    private final java.lang.String type
+
+    public void <init>(java.lang.String id, java.lang.String title, int age)
+
+    public final java.lang.String component1()
+
+    public final java.lang.String component2()
+
+    public final int component3()
+
+    public final bla.FooEntity copy(java.lang.String id, java.lang.String title, int age)
+
+    public static bla.FooEntity copy$default(bla.FooEntity p0, java.lang.String p1, java.lang.String p2, int p3, int p4, java.lang.Object p5)
+
+    public boolean equals(java.lang.Object other)
+
+    public final int getAge()
+
+    public java.lang.String getId()
+
+    public final java.lang.String getTitle()
+
+    public java.lang.String getType()
+
+    public int hashCode()
+
+    public java.lang.String toString()
+}
+
+public final class foo/bar/MyClass : java/lang/Object {
+    public void <init>()
+
+    public final java.lang.String foo()
+}

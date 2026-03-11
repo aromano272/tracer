@@ -1,0 +1,320 @@
+FILE fqName:bla fileName:/entity.kt
+  CLASS CLASS name:FooEntity modality:FINAL visibility:public [data] superTypes:[bla.Entity]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:bla.FooEntity
+    PROPERTY name:id visibility:public modality:OPEN [val]
+      overridden:
+        public abstract id: com.andreromano.tracer.Tracer<kotlin.String> declared in bla.Entity
+      FIELD PROPERTY_BACKING_FIELD name:id type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'id: com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity.<init>' type=com.andreromano.tracer.Tracer<kotlin.String> origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-id> visibility:public modality:OPEN returnType:com.andreromano.tracer.Tracer<kotlin.String>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+        correspondingProperty: PROPERTY name:id visibility:public modality:OPEN [val]
+        overridden:
+          public abstract fun <get-id> (): com.andreromano.tracer.Tracer<kotlin.String> declared in bla.Entity
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun <get-id> (): com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.<get-id>' type=bla.FooEntity origin=null
+    PROPERTY name:type visibility:public modality:OPEN [val]
+      overridden:
+        public abstract type: com.andreromano.tracer.Tracer<kotlin.String> declared in bla.Entity
+      FIELD PROPERTY_BACKING_FIELD name:type type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'type: com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity.<init>' type=com.andreromano.tracer.Tracer<kotlin.String> origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-type> visibility:public modality:OPEN returnType:com.andreromano.tracer.Tracer<kotlin.String>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+        correspondingProperty: PROPERTY name:type visibility:public modality:OPEN [val]
+        overridden:
+          public abstract fun <get-type> (): com.andreromano.tracer.Tracer<kotlin.String> declared in bla.Entity
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun <get-type> (): com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:type type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.<get-type>' type=bla.FooEntity origin=null
+    PROPERTY name:title visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:title type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'title: com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity.<init>' type=com.andreromano.tracer.Tracer<kotlin.String> origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-title> visibility:public modality:FINAL returnType:com.andreromano.tracer.Tracer<kotlin.String>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+        correspondingProperty: PROPERTY name:title visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-title> (): com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.<get-title>' type=bla.FooEntity origin=null
+    PROPERTY name:age visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:age type:com.andreromano.tracer.Tracer<kotlin.Int> visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'age: com.andreromano.tracer.Tracer<kotlin.Int> declared in bla.FooEntity.<init>' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-age> visibility:public modality:FINAL returnType:com.andreromano.tracer.Tracer<kotlin.Int>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+        correspondingProperty: PROPERTY name:age visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-age> (): com.andreromano.tracer.Tracer<kotlin.Int> declared in bla.FooEntity'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:com.andreromano.tracer.Tracer<kotlin.Int> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.<get-age>' type=bla.FooEntity origin=null
+    CONSTRUCTOR visibility:public returnType:bla.FooEntity [primary]
+      VALUE_PARAMETER kind:Regular name:id index:0 type:com.andreromano.tracer.Tracer<kotlin.String>
+      VALUE_PARAMETER kind:Regular name:type index:1 type:com.andreromano.tracer.Tracer<kotlin.String>
+      VALUE_PARAMETER kind:Regular name:title index:2 type:com.andreromano.tracer.Tracer<kotlin.String>
+      VALUE_PARAMETER kind:Regular name:age index:3 type:com.andreromano.tracer.Tracer<kotlin.Int>
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:FooEntity modality:FINAL visibility:public [data] superTypes:[bla.Entity]' type=kotlin.Unit
+    CONSTRUCTOR visibility:public returnType:bla.FooEntity
+      VALUE_PARAMETER kind:Regular name:id index:0 type:kotlin.String
+      VALUE_PARAMETER kind:Regular name:type index:1 type:kotlin.String
+      VALUE_PARAMETER kind:Regular name:title index:2 type:kotlin.String
+      VALUE_PARAMETER kind:Regular name:age index:3 type:kotlin.Int
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> (id: com.andreromano.tracer.Tracer<kotlin.String>, type: com.andreromano.tracer.Tracer<kotlin.String>, title: com.andreromano.tracer.Tracer<kotlin.String>, age: com.andreromano.tracer.Tracer<kotlin.Int>) declared in bla.FooEntity'
+          ARG id: CONSTRUCTOR_CALL 'public constructor <init> (entityId: kotlin.String, entityType: kotlin.String, fieldName: kotlin.String, value: T of com.andreromano.tracer.Tracer) declared in com.andreromano.tracer.Tracer' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            TYPE_ARG (of class) T: kotlin.String
+            ARG entityId: GET_VAR 'id: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+            ARG entityType: GET_VAR 'type: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+            ARG fieldName: CONST String type=kotlin.String value="id"
+            ARG value: GET_VAR 'id: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+          ARG type: CONSTRUCTOR_CALL 'public constructor <init> (entityId: kotlin.String, entityType: kotlin.String, fieldName: kotlin.String, value: T of com.andreromano.tracer.Tracer) declared in com.andreromano.tracer.Tracer' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            TYPE_ARG (of class) T: kotlin.String
+            ARG entityId: GET_VAR 'id: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+            ARG entityType: GET_VAR 'type: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+            ARG fieldName: CONST String type=kotlin.String value="type"
+            ARG value: GET_VAR 'type: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+          ARG title: CONSTRUCTOR_CALL 'public constructor <init> (entityId: kotlin.String, entityType: kotlin.String, fieldName: kotlin.String, value: T of com.andreromano.tracer.Tracer) declared in com.andreromano.tracer.Tracer' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            TYPE_ARG (of class) T: kotlin.String
+            ARG entityId: GET_VAR 'id: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+            ARG entityType: GET_VAR 'type: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+            ARG fieldName: CONST String type=kotlin.String value="title"
+            ARG value: GET_VAR 'title: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+          ARG age: CONSTRUCTOR_CALL 'public constructor <init> (entityId: kotlin.String, entityType: kotlin.String, fieldName: kotlin.String, value: T of com.andreromano.tracer.Tracer) declared in com.andreromano.tracer.Tracer' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=null
+            TYPE_ARG (of class) T: kotlin.Int
+            ARG entityId: GET_VAR 'id: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+            ARG entityType: GET_VAR 'type: kotlin.String declared in bla.FooEntity.<init>' type=kotlin.String origin=null
+            ARG fieldName: CONST String type=kotlin.String value="age"
+            ARG value: GET_VAR 'age: kotlin.Int declared in bla.FooEntity.<init>' type=kotlin.Int origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:component1 visibility:public modality:FINAL returnType:com.andreromano.tracer.Tracer<kotlin.String> [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component1 (): com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.component1' type=bla.FooEntity origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:component2 visibility:public modality:FINAL returnType:com.andreromano.tracer.Tracer<kotlin.String> [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component2 (): com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:type type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.component2' type=bla.FooEntity origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:component3 visibility:public modality:FINAL returnType:com.andreromano.tracer.Tracer<kotlin.String> [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component3 (): com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.component3' type=bla.FooEntity origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:component4 visibility:public modality:FINAL returnType:com.andreromano.tracer.Tracer<kotlin.Int> [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component4 (): com.andreromano.tracer.Tracer<kotlin.Int> declared in bla.FooEntity'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:com.andreromano.tracer.Tracer<kotlin.Int> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.component4' type=bla.FooEntity origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:copy visibility:public modality:FINAL returnType:bla.FooEntity
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      VALUE_PARAMETER kind:Regular name:id index:1 type:com.andreromano.tracer.Tracer<kotlin.String>
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.copy' type=bla.FooEntity origin=null
+      VALUE_PARAMETER kind:Regular name:type index:2 type:com.andreromano.tracer.Tracer<kotlin.String>
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:type type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.copy' type=bla.FooEntity origin=null
+      VALUE_PARAMETER kind:Regular name:title index:3 type:com.andreromano.tracer.Tracer<kotlin.String>
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.copy' type=bla.FooEntity origin=null
+      VALUE_PARAMETER kind:Regular name:age index:4 type:com.andreromano.tracer.Tracer<kotlin.Int>
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:com.andreromano.tracer.Tracer<kotlin.Int> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=null
+            receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.copy' type=bla.FooEntity origin=null
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun copy (id: com.andreromano.tracer.Tracer<kotlin.String>, type: com.andreromano.tracer.Tracer<kotlin.String>, title: com.andreromano.tracer.Tracer<kotlin.String>, age: com.andreromano.tracer.Tracer<kotlin.Int>): bla.FooEntity declared in bla.FooEntity'
+          CONSTRUCTOR_CALL 'public constructor <init> (id: com.andreromano.tracer.Tracer<kotlin.String>, type: com.andreromano.tracer.Tracer<kotlin.String>, title: com.andreromano.tracer.Tracer<kotlin.String>, age: com.andreromano.tracer.Tracer<kotlin.Int>) declared in bla.FooEntity' type=bla.FooEntity origin=null
+            ARG id: GET_VAR 'id: com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity.copy' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            ARG type: GET_VAR 'type: com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity.copy' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            ARG title: GET_VAR 'title: com.andreromano.tracer.Tracer<kotlin.String> declared in bla.FooEntity.copy' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+            ARG age: GET_VAR 'age: com.andreromano.tracer.Tracer<kotlin.Int> declared in bla.FooEntity.copy' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.Entity
+      BLOCK_BODY
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun EQEQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQEQ
+              ARG arg0: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+              ARG arg1: GET_VAR 'other: kotlin.Any? declared in bla.FooEntity.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=true
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: TYPE_OP type=kotlin.Boolean origin=NOT_INSTANCEOF typeOperand=bla.FooEntity
+              GET_VAR 'other: kotlin.Any? declared in bla.FooEntity.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        VAR IR_TEMPORARY_VARIABLE name:tmp_0 type:bla.FooEntity [val]
+          TYPE_OP type=bla.FooEntity origin=IMPLICIT_CAST typeOperand=bla.FooEntity
+            GET_VAR 'other: kotlin.Any? declared in bla.FooEntity.equals' type=kotlin.Any? origin=null
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+                  receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+                  receiver: GET_VAR 'val tmp_0: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:type type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+                  receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:type type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+                  receiver: GET_VAR 'val tmp_0: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+                  receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+                  receiver: GET_VAR 'val tmp_0: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:com.andreromano.tracer.Tracer<kotlin.Int> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=null
+                  receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:com.andreromano.tracer.Tracer<kotlin.Int> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=null
+                  receiver: GET_VAR 'val tmp_0: bla.FooEntity declared in bla.FooEntity.equals' type=bla.FooEntity origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+              CONST Boolean type=kotlin.Boolean value=false
+        RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in bla.FooEntity'
+          CONST Boolean type=kotlin.Boolean value=true
+    FUN GENERATED_DATA_CLASS_MEMBER name:hashCode visibility:public modality:OPEN returnType:kotlin.Int
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in bla.Entity
+      BLOCK_BODY
+        VAR name:result type:kotlin.Int [var]
+          CALL 'public open fun hashCode (): kotlin.Int declared in com.andreromano.tracer.Tracer' type=kotlin.Int origin=null
+            ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.hashCode' type=bla.FooEntity origin=null
+        SET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Unit origin=EQ
+          CALL 'public final fun plus (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+            ARG <this>: CALL 'public final fun times (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+              ARG <this>: GET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Int origin=null
+              ARG other: CONST Int type=kotlin.Int value=31
+            ARG other: CALL 'public open fun hashCode (): kotlin.Int declared in com.andreromano.tracer.Tracer' type=kotlin.Int origin=null
+              ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:type type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+                receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.hashCode' type=bla.FooEntity origin=null
+        SET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Unit origin=EQ
+          CALL 'public final fun plus (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+            ARG <this>: CALL 'public final fun times (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+              ARG <this>: GET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Int origin=null
+              ARG other: CONST Int type=kotlin.Int value=31
+            ARG other: CALL 'public open fun hashCode (): kotlin.Int declared in com.andreromano.tracer.Tracer' type=kotlin.Int origin=null
+              ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+                receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.hashCode' type=bla.FooEntity origin=null
+        SET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Unit origin=EQ
+          CALL 'public final fun plus (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+            ARG <this>: CALL 'public final fun times (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+              ARG <this>: GET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Int origin=null
+              ARG other: CONST Int type=kotlin.Int value=31
+            ARG other: CALL 'public open fun hashCode (): kotlin.Int declared in com.andreromano.tracer.Tracer' type=kotlin.Int origin=null
+              ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:com.andreromano.tracer.Tracer<kotlin.Int> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=null
+                receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.hashCode' type=bla.FooEntity origin=null
+        RETURN type=kotlin.Nothing from='public open fun hashCode (): kotlin.Int declared in bla.FooEntity'
+          GET_VAR 'var result: kotlin.Int declared in bla.FooEntity.hashCode' type=kotlin.Int origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:toString visibility:public modality:OPEN returnType:kotlin.String
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.FooEntity
+      overridden:
+        public open fun toString (): kotlin.String declared in bla.Entity
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public open fun toString (): kotlin.String declared in bla.FooEntity'
+          STRING_CONCATENATION type=kotlin.String
+            CONST String type=kotlin.String value="FooEntity("
+            CONST String type=kotlin.String value="id="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:id type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.toString' type=bla.FooEntity origin=null
+            CONST String type=kotlin.String value=", "
+            CONST String type=kotlin.String value="type="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:type type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.toString' type=bla.FooEntity origin=null
+            CONST String type=kotlin.String value=", "
+            CONST String type=kotlin.String value="title="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:title type:com.andreromano.tracer.Tracer<kotlin.String> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.String> origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.toString' type=bla.FooEntity origin=null
+            CONST String type=kotlin.String value=", "
+            CONST String type=kotlin.String value="age="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:age type:com.andreromano.tracer.Tracer<kotlin.Int> visibility:private [final]' type=com.andreromano.tracer.Tracer<kotlin.Int> origin=null
+              receiver: GET_VAR '<this>: bla.FooEntity declared in bla.FooEntity.toString' type=bla.FooEntity origin=null
+            CONST String type=kotlin.String value=")"
+  CLASS INTERFACE name:Entity modality:ABSTRACT visibility:public superTypes:[kotlin.Any]
+    annotations:
+      TraceableEntity
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:bla.Entity
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+    PROPERTY name:id visibility:public modality:ABSTRACT [val]
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-id> visibility:public modality:ABSTRACT returnType:com.andreromano.tracer.Tracer<kotlin.String>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Entity
+        correspondingProperty: PROPERTY name:id visibility:public modality:ABSTRACT [val]
+    PROPERTY name:type visibility:public modality:ABSTRACT [val]
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-type> visibility:public modality:ABSTRACT returnType:com.andreromano.tracer.Tracer<kotlin.String>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:bla.Entity
+        correspondingProperty: PROPERTY name:type visibility:public modality:ABSTRACT [val]
+  FUN name:box visibility:public modality:FINAL returnType:kotlin.String
+    BLOCK_BODY
+      RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in bla'
+        CONST String type=kotlin.String value="OK"
+FILE fqName:foo.bar fileName:foo/bar/MyClass.kt
+  CLASS GENERATED[com.andreromano.tracer.fir.SimpleClassGenerator.Key] CLASS name:MyClass modality:FINAL visibility:public superTypes:[kotlin.Any]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:foo.bar.MyClass
+    CONSTRUCTOR GENERATED[com.andreromano.tracer.fir.SimpleClassGenerator.Key] visibility:public returnType:foo.bar.MyClass
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS GENERATED[com.andreromano.tracer.fir.SimpleClassGenerator.Key] CLASS name:MyClass modality:FINAL visibility:public superTypes:[kotlin.Any]' type=foo.bar.MyClass
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+    FUN GENERATED[com.andreromano.tracer.fir.SimpleClassGenerator.Key] name:foo visibility:public modality:FINAL returnType:kotlin.String
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:foo.bar.MyClass
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun foo (): kotlin.String declared in foo.bar.MyClass'
+          CONST String type=kotlin.String value="Hello world"

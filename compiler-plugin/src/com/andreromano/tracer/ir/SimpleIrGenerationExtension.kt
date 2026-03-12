@@ -8,11 +8,12 @@ import org.jetbrains.kotlin.ir.visitors.transformChildrenVoid
 
 class SimpleIrGenerationExtension: IrGenerationExtension {
     override fun generate(moduleFragment: IrModuleFragment, pluginContext: IrPluginContext) {
-        val transformers = listOf(SimpleIrBodyGenerator(pluginContext))
-        for (transformer in transformers) {
-            moduleFragment.acceptChildrenVoid(transformer)
-        }
+//        val transformers = listOf(SimpleIrBodyGenerator(pluginContext))
+//        for (transformer in transformers) {
+//            moduleFragment.acceptChildrenVoid(transformer)
+//        }
 
-        moduleFragment.transformChildrenVoid(TracerTransformer(pluginContext))
+//        moduleFragment.transformChildrenVoid(TracerTransformer(pluginContext))
+        moduleFragment.transform(TracerTransformer(pluginContext), null)
     }
 }

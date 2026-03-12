@@ -5,28 +5,16 @@ import com.andreromano.tracer.Tracer
 
 @TraceableEntity
 interface Entity {
-    val id: Tracer<String>
-    val type: Tracer<String>
+    val id: String
+    val type: String
 }
 
 data class FooEntity(
-    override val id: Tracer<String>,
-    override val type: Tracer<String>,
-    val title: Tracer<String>,
-    val age: Tracer<Int>,
-) : Entity {
-    constructor(
-        id: String,
-        type: String,
-        title: String,
-        age: Int,
-    ) : this(
-        Tracer(id, type, "id", id),
-        Tracer(id, type, "type", type),
-        Tracer(id, type, "title", title),
-        Tracer(id, type, "age", age),
-    )
-}
+    override val id: String,
+    override val type: String,
+    val title: String,
+    val age: Int,
+) : Entity
 
 fun box(): String {
     return "OK"

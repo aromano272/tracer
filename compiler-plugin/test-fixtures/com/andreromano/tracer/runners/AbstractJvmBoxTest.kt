@@ -15,8 +15,8 @@ import org.jetbrains.kotlin.test.runners.codegen.AbstractIrAsmLikeInstructionLis
 import org.jetbrains.kotlin.test.services.EnvironmentBasedStandardLibrariesPathProvider
 import org.jetbrains.kotlin.test.services.KotlinStandardLibrariesPathProvider
 
-//open class AbstractJvmBoxTest : AbstractFirBlackBoxCodegenTestBase(FirParser.LightTree) {
-open class AbstractJvmBoxTest : AbstractFirAsmLikeInstructionListingTestBase(FirParser.LightTree) {
+open class AbstractJvmBoxTest : AbstractFirBlackBoxCodegenTestBase(FirParser.LightTree) {
+//open class AbstractJvmBoxTest : AbstractFirAsmLikeInstructionListingTestBase(FirParser.LightTree) {
 //open class AbstractJvmBoxTest : AbstractIrAsmLikeInstructionListingTest() {
 
     override fun createKotlinStandardLibrariesPathProvider(): KotlinStandardLibrariesPathProvider {
